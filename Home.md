@@ -19,21 +19,17 @@ Creating a complicated configuration for syslog-ng, especially one that spans mu
 
 # Timeline
 From 21 April to 19 May:
-Reading documentation of syslog-ng and the AMQP specification.
+Reading documentation of syslog-ng and the JSON specification.
 Getting familiar with the syslog-ng's configuration files and how it's parsed
 
-From 20 May to 22 June:
+From 20 May to 27 June:
 Designing the structure of the new source plugin
-Implementing and integrating at least the basics of the new source plugin
-
-From 23 June to 27 June:
-Implementing all of the suggested features of the source plugin
+Implementing and integrating the new source plugin
 
 From 28 June to 3 August:
 
 From 4 August to 17 August:
-Finalizing the changes in the content.
-Refactoring, writing tests, improving documentation
+Writing tests, improving documentation
 
 From 18 August to 22 August:
 Finalizing the code for the final evaluation
