@@ -18,6 +18,25 @@ Creating a complicated configuration for syslog-ng, especially one that spans mu
 - visualizer? (graphviz)
 
 # Timeline
+From 21 April to 19 May:
+Reading documentation of syslog-ng and the AMQP specification.
+Getting familiar with the syslog-ng's configuration files and how it's parsed
+
+From 20 May to 22 June:
+Designing the structure of the new source plugin
+Implementing and integrating at least the basics of the new source plugin
+
+From 23 June to 27 June:
+Implementing all of the suggested features of the source plugin
+
+From 28 June to 3 August:
+
+From 4 August to 17 August:
+Finalizing the changes in the content.
+Refactoring, writing tests, improving documentation
+
+From 18 August to 22 August:
+Finalizing the code for the final evaluation
 
 # About me
 I'm an undergraduate student at Budapest University of Technology and Economics, Hungary learning Computer Science.
@@ -26,7 +45,9 @@ I'm interested in algorithm theory especially when it comes to performance. I al
 
 I learned algorithm theory for two years, so I've seen several algorithms that might be useful for this project. I've participated in a few projects related to OpenCV, OpenGL and OpenCL. I'm familiar with C, C# and C++. I've alredy worked on a small issue (#197) at syslog-ng, so I've got a basic view of the code base.
 
-# Contact:
+# Contact information
+Name: Tamás Bence Gedai
+e-mail: gedai.bence@gmail.com
 
 Desirable skills:
 Familiarity with syslog-ng on at least a strong user level
