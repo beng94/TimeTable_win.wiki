@@ -1,12 +1,10 @@
 Project: Configuration visualization
 
-Brief description
-
-Creating a complicated configuration for syslog-ng, especially one that spans multiple configuration files and uses advanced features like blocks or junctions is no small task. Debugging them is even harder. The goal of this project is to write a tool that gives an overview of syslog-ng's configuration: a visual graph of how the different pieces are connected. This tool would consist of two parts: one embedded in syslog-ng that works on the instantiated internal structures of syslog-ng, and an external part that does the actual visualization.
+# Project proposal
+The goal of this project is to implement a new feature in syslog-ng that enables the users to visualize their configuration with all the sources and destinations.
 
 # Benefits
-- full scale picture about the system
-- easier to debug
+This tool would give the user an overview of the configuration therefore it might make it easier to find possible bugs and leaks in the system.
 - detect potentially long routes
 
 # Deliverables
@@ -44,10 +42,3 @@ I learned algorithm theory for two years, so I've seen several algorithms that m
 # Contact information
 Name: Tamás Bence Gedai
 e-mail: gedai.bence@gmail.com
-
-Desirable skills:
-Familiarity with syslog-ng on at least a strong user level
-Familiarity with the C language (deep knowledge not required, but C coding experience is strongly recommended)
-Familiarity with (or willingness to learn) data structures in C and Glib (trees, hash maps, arrays, and so on)
-Fundamental skills in graph theory, and theory of graph drawing
-Prior knowledge of the syslog-ng code base is recommended, but not required
