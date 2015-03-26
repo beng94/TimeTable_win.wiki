@@ -5,7 +5,6 @@ The goal of this project is to implement a new feature in syslog-ng that enables
 
 # Benefits
 This tool would give the user an overview of the configuration therefore it might make it easier to find possible bugs and leaks in the system.
-- detect potentially long routes
 
 # Deliverables
 
@@ -14,21 +13,21 @@ I'd like to implement this tool separate form syslog-ng. So for the configuratio
 
 Optionally the resolution of the graph will be adjustable. By default I'd like to display a directed graph, where an arc represent's the direction of the data flow and a node stands for either a source, destination, filter, rewrite or a parser.
 
-To build up the directed graph that I need for generating the output, I'd like to use Bison, therefore hopefully I'll be able to convert parts of the syslog-ng's grammar file. I'm thinking about parsing the log sections of the config file, then combine them. To combine separate logs, I'd like to look for the same nodes and then merge them.
+To build up the directed graph that I need for generating the output, I'd like to use Bison, hopefully I'll be able to convert parts of the syslog-ng's grammar file. I'm thinking about parsing the log sections of the config file, then combine them. To combine separate logs, I'd like to look for the same nodes and then merge them.
 
-For storing the graph, I'd like to use glib which is alredy beeing used by syslog-ng.
+For storing the graph, I'd like to use glib which is alredy beeing used by syslog-ng. As a graph representation, I'm planning to use n-ary trees.
 
 From the stored graph I'd like to generate the output in a DOT format which can be directed into the graphviz.
 
 For the visualization I'm plannig to use graphviz, which uses DOT format.
-# Timeline
-From 21 April to 19 May:
-Reading documentation of syslog-ng and the JSON specification.
-Getting familiar with the syslog-ng's configuration files and how it's parsed
 
-From 20 May to 27 June:
-Designing the structure of the new source plugin
-Implementing and integrating the new source plugin
+# Timeline
+From 25 May to 2 June:
+Reading documentation of syslog-ng and examining the syslog-ng's grammar file.
+Getting familiar with the syslog-ng's configuration files and how it's parsed.
+
+From 2 June to 27 June:
+Implementing the basic 
 
 From 28 June to 3 August:
 
