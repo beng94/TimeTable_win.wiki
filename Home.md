@@ -10,11 +10,17 @@ This tool would give the user an overview of the configuration therefore it migh
 # Deliverables
 
 # Implementation
-- using built in parser
-- building up a graph
-- output format? (JSON, XML)
-- visualizer? (graphviz)
+I'd like to implement this tool separate form syslog-ng. So for the configuration's visualization the syslog-ng won't be needed to be run.
 
+Optionally the resolution of the graph will be adjustable. By default I'd like to display a directed graph, where an arc represent's the direction of the data flow and a node stands for either a source, destination, filter, rewrite or a parser.
+
+To build up the directed graph that I need for generating the output, I'd like to use Bison, therefore hopefully I'll be able to convert parts of the syslog-ng's grammar file. I'm thinking about parsing the log sections of the config file, then combine them. To combine separate logs, I'd like to look for the same nodes and then merge them.
+
+For storing the graph, I'd like to use glib which is alredy beeing used by syslog-ng.
+
+From the stored graph I'd like to generate the output in a DOT format which can be directed into the graphviz.
+
+For the visualization I'm plannig to use graphviz, which uses DOT format.
 # Timeline
 From 21 April to 19 May:
 Reading documentation of syslog-ng and the JSON specification.
